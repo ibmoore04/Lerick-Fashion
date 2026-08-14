@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lerick Fashion | Styling & Apparel Design | Bespoke Tailoring</title>
+  <meta name="description" content="Exquisite bespoke tailoring, African native wears (Agbada, Senator, Kaftan), bespoke suits, and custom apparel design. Styling with precision, perfecting your look.">
+  
+  <!-- Tailwind CSS Static CDN Fallback + Script -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (typeof tailwind !== 'undefined') {
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: {
+                300: '#F5E095',
+                400: '#F3E5AB',
+                500: '#D4AF37',
+                600: '#AA7C11',
+                700: '#8C620A',
+              },
+              obsidian: '#08080a',
+              charcoal: '#121216',
+              surface: '#1a1a22'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-obsidian text-zinc-100 antialiased selection:bg-gold-500 selection:text-black">
+
+  <!-- NAVIGATION HEADER -->
+  <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-2.5 bg-obsidian/90 backdrop-blur-md border-b border-gold-500/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-full overflow-hidden border border-gold-500/40 p-0.5 group-hover:border-gold-500 transition-all duration-300 shadow-lg shadow-gold-500/10">
+          <img src="assets/images/logo.png" alt="Lerick Fashion Logo" class="w-full h-full object-cover rounded-full">
+        </div>
+        <div>
+          <span class="font-heading text-lg sm:text-xl font-bold tracking-wider gold-text-gradient block leading-none">LERICK</span>
+          <span class="text-[8px] sm:text-[9px] tracking-[0.2em] text-gold-400/80 font-sans uppercase font-medium">Styling | Apparel Design</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-gold-400 font-semibold text-sm tracking-wide transition-colors">Home</a>
+        <a href="about.html" class="text-zinc-300 hover:text-gold-400 text-sm tracking-wide transition-colors">About</a>
+        <a href="shop.html" class="text-zinc-300 hover:text-gold-400 text-sm tracking-wide transition-colors">Shop</a>
+        <a href="contact.html" class="text-zinc-300 hover:text-gold-400 text-sm tracking-wide transition-colors">Contact</a>
+      </nav>
+
+      <!-- Header Action CTA -->
+      <div class="hidden md:flex items-center gap-4">
+        <a href="https://wa.me/2348148581058?text=Hello%20Lerick%20Fashion,%20I%20would%20like%20to%20book%20a%20styling%20session!" target="_blank" class="gold-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-wider flex items-center gap-2">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+          <span>Book Session</span>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-zinc-300 hover:text-gold-400 text-2xl focus:outline-none" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div id="mobile-nav" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-xl hidden flex-col justify-between p-8 transition-all">
+    <div class="flex items-center justify-between border-b border-gold-500/20 pb-6">
+      <div class="flex items-center gap-3">
+        <img src="assets/images/logo.png" alt="Lerick Fashion" class="w-10 h-10 rounded-full border border-gold-500">
+        <span class="font-heading text-lg font-bold gold-text-gradient">LERICK FASHION</span>
+      </div>
+      <button id="close-menu-btn" class="text-zinc-400 hover:text-gold-400 text-2xl">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="flex flex-col gap-6 my-auto text-center">
+      <a href="index.html" class="font-heading text-2xl text-gold-400 font-bold">Home</a>
+      <a href="about.html" class="font-heading text-2xl text-zinc-200 hover:text-gold-400">About</a>
+      <a href="shop.html" class="font-heading text-2xl text-zinc-200 hover:text-gold-400">Shop</a>
+      <a href="contact.html" class="font-heading text-2xl text-zinc-200 hover:text-gold-400">Contact</a>
+    </div>
+
+    <div class="flex flex-col gap-4 border-t border-gold-500/20 pt-6 text-center">
+      <a href="tel:08148581058" class="text-zinc-400 text-sm flex items-center justify-center gap-2">
+        <i class="fa-solid fa-phone text-gold-400"></i> 08148581058
+      </a>
+      <a href="https://wa.me/2348148581058" target="_blank" class="gold-btn py-3 rounded-xl text-xs uppercase tracking-wider">
+        Book Styling Session
+      </a>
+    </div>
+  </div>
+
+
+  <!-- HERO SECTION -->
+  <section class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden bg-gradient-to-b from-obsidian via-charcoal to-obsidian">
+    <!-- Ambient Gold Radial Background Glow -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-gold-500/10 rounded-full blur-[140px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Hero Text Column -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left reveal-on-scroll">
+          <div class="inline-flex items-center gap-2 luxury-badge">
+            <i class="fa-solid fa-crown text-gold-500"></i>
+            <span>Styling With Precision</span>
+          </div>
+
+          <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
+            EXQUISITE <br>
+            <span class="gold-text-gradient">FASHION</span>
+          </h1>
+
+          <p class="font-serif text-lg sm:text-xl text-zinc-300 italic tracking-wide max-w-xl mx-auto lg:mx-0">
+            "STYLING WITH PRECISION, PERFECTING YOUR LOOK"
+          </p>
+
+          <p class="text-gold-300 font-heading text-xl sm:text-2xl font-bold tracking-widest uppercase py-2">
+            Look Sharp. Feel Confident.
+          </p>
+
+          <p class="text-zinc-400 text-sm sm:text-base leading-relaxed max-w-lg mx-auto lg:mx-0">
+            Welcome to Lerick Fashion — where master African craftsmanship meets bespoke luxury tailoring. We create sharp native attire, Senator wear, Agbada, suits, and everyday casuals tailored specifically to your unique fit.
+          </p>
+
+          <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-4">
+            <a href="shop.html" class="gold-btn px-8 py-4 rounded-full text-xs uppercase tracking-widest flex items-center gap-3">
+              <span>Explore Collection</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+            <button class="open-order-modal outline-gold-btn px-8 py-4 rounded-full text-xs uppercase tracking-widest flex items-center gap-3" data-title="Bespoke Styling Session">
+              <i class="fa-brands fa-whatsapp text-base text-emerald-400"></i>
+              <span>Order / Book Session</span>
+            </button>
+          </div>
+
+          <!-- Quick Contact Highlights -->
+          <div class="pt-8 border-t border-zinc-800/80 grid grid-cols-2 sm:grid-cols-3 gap-4 text-left max-w-xl mx-auto lg:mx-0">
+            <div>
+              <span class="text-xs text-zinc-500 uppercase tracking-wider block">Call / WhatsApp</span>
+              <span class="text-sm font-semibold text-gold-400">08148581058</span>
+            </div>
+            <div>
+              <span class="text-xs text-zinc-500 uppercase tracking-wider block">Location</span>
+              <span class="text-sm font-semibold text-zinc-300">Isoku, Ijebu, Ogun</span>
+            </div>
+            <div class="col-span-2 sm:col-span-1">
+              <span class="text-xs text-zinc-500 uppercase tracking-wider block">Delivery</span>
+              <span class="text-sm font-semibold text-emerald-400"><i class="fa-solid fa-truck-fast mr-1"></i> Nationwide</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase -->
+        <div class="lg:col-span-5 relative reveal-on-scroll">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Decorative Gold Frame -->
+            <div class="absolute -inset-3 rounded-2xl bg-gradient-to-r from-gold-600 via-gold-400 to-gold-700 opacity-30 blur-md animate-pulse-glow"></div>
+            
+            <div class="relative rounded-2xl overflow-hidden border border-gold-500/30 bg-charcoal shadow-2xl">
+              <img src="assets/images/hero.png" alt="Lerick Bespoke Suit Model" class="w-full h-[520px] object-cover object-top transform hover:scale-105 transition-transform duration-700">
+              
+              <!-- Floating Overlay Badge -->
+              <div class="absolute bottom-4 left-4 right-4 glass-panel p-4 rounded-xl border border-gold-500/30 flex items-center justify-between">
+                <div>
+                  <h4 class="font-heading text-sm font-bold text-white">Bespoke Suit & Formal Wear</h4>
+                  <p class="text-xs text-gold-300">Custom Measurement Guarantee</p>
+                </div>
+                <div class="w-10 h-10 rounded-full bg-gold-500 text-black flex items-center justify-center text-lg font-bold">
+                  LE
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- "FOR YOUR:" SERVICES OFFERED SECTION -->
+  <section class="py-20 bg-charcoal relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal-on-scroll">
+        <span class="luxury-badge">Comprehensive Services</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-3">
+          FOR <span class="gold-text-gradient">YOUR LOOK</span>
+        </h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent mx-auto mt-4"></div>
+        <p class="text-zinc-400 text-sm mt-4">
+          From regal African traditional attires to sleek corporate suits and wardrobe consultations.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Service Card 1 -->
+        <div class="glass-card p-6 rounded-2xl flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 text-2xl mb-5 group-hover:bg-gold-500 group-hover:text-black transition-all">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white group-hover:text-gold-300 transition-colors">
+              Bespoke Suits & Formal Wears
+            </h3>
+            <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+              Precision pattern cutting for 2-piece & 3-piece formal suits, blazers, and corporate tuxedos.
+            </p>
+          </div>
+          <a href="shop.html?category=suits" class="mt-6 text-xs text-gold-400 font-semibold flex items-center gap-2 group-hover:translate-x-1 transition-transform">
+            <span>View Styles</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="glass-card p-6 rounded-2xl flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 text-2xl mb-5 group-hover:bg-gold-500 group-hover:text-black transition-all">
+              <i class="fa-solid fa-shirt"></i>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white group-hover:text-gold-300 transition-colors">
+              Traditional & African Wears
+            </h3>
+            <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+              Authentic luxury African traditional attires, wedding groomsmen outfits, and cultural wear.
+            </p>
+          </div>
+          <a href="shop.html?category=traditional" class="mt-6 text-xs text-gold-400 font-semibold flex items-center gap-2 group-hover:translate-x-1 transition-transform">
+            <span>View Styles</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="glass-card p-6 rounded-2xl flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 text-2xl mb-5 group-hover:bg-gold-500 group-hover:text-black transition-all">
+              <i class="fa-solid fa-crown"></i>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white group-hover:text-gold-300 transition-colors">
+              Native Attire (Agbada, Senator, Kaftan)
+            </h3>
+            <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+              Grand embroidered Agbadas, fitted Senator sets, and sleek Kaftan designs tailored to perfection.
+            </p>
+          </div>
+          <a href="shop.html?category=native" class="mt-6 text-xs text-gold-400 font-semibold flex items-center gap-2 group-hover:translate-x-1 transition-transform">
+            <span>View Styles</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="glass-card p-6 rounded-2xl flex flex-col justify-between group">
+          <div>
+            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 text-2xl mb-5 group-hover:bg-gold-500 group-hover:text-black transition-all">
+              <i class="fa-solid fa-vest"></i>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-white group-hover:text-gold-300 transition-colors">
+              Smart Casuals & Everyday Wears
+            </h3>
+            <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+              Tailored button-downs, casual short sleeve shirts, and executive daily wear.
+            </p>
+          </div>
+          <a href="shop.html?category=casual" class="mt-6 text-xs text-gold-400 font-semibold flex items-center gap-2 group-hover:translate-x-1 transition-transform">
+            <span>View Styles</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Additional Services Strip -->
+        <div class="col-span-1 sm:col-span-2 lg:col-span-4 p-6 rounded-2xl bg-surface border border-gold-500/20 grid grid-cols-1 md:grid-cols-3 gap-6 mt-4">
+          <div class="flex items-center gap-4">
+            <i class="fa-solid fa-scissors text-gold-400 text-2xl"></i>
+            <div>
+              <h4 class="text-sm font-bold text-white">Custom Pattern & Fabric Selection</h4>
+              <p class="text-xs text-zinc-400">Curated cashmere, wool, cashmere cotton, and wool blends.</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <i class="fa-solid fa-clipboard-check text-gold-400 text-2xl"></i>
+            <div>
+              <h4 class="text-sm font-bold text-white">Wardrobe Audit & Styling</h4>
+              <p class="text-xs text-zinc-400">Professional consultation to upgrade your personal wardrobe.</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <i class="fa-solid fa-comments text-gold-400 text-2xl"></i>
+            <div>
+              <h4 class="text-sm font-bold text-white">Sourcing & Consultation</h4>
+              <p class="text-xs text-zinc-400">Exclusive fabric sourcing and customized styling advice.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SIGNATURE OUTFIT CATEGORIES SHOWCASE -->
+  <section class="py-20 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 reveal-on-scroll">
+        <div>
+          <span class="luxury-badge">Tailored Collections</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-2">
+            SIGNATURE <span class="gold-text-gradient">CATEGORIES</span>
+          </h2>
+        </div>
+        <a href="shop.html" class="mt-4 md:mt-0 text-sm font-semibold text-gold-400 hover:text-gold-300 flex items-center gap-2">
+          <span>Explore All Outfits</span> <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        
+        <!-- Category 1: Bespoke Suits -->
+        <div class="group relative rounded-2xl overflow-hidden border border-gold-500/20 bg-surface h-96 reveal-on-scroll">
+          <img src="assets/images/hero.png" alt="Bespoke Suits" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-5 text-center">
+            <span class="text-[10px] text-gold-400 tracking-widest uppercase font-bold">Executive Line</span>
+            <h3 class="font-heading text-lg font-bold text-white mt-1">Bespoke Suits</h3>
+            <button class="open-order-modal mt-3 text-xs gold-btn px-4 py-2 rounded-full w-full opacity-90 group-hover:opacity-100" data-title="Bespoke Suit Order">
+              Quick Order
+            </button>
+          </div>
+        </div>
+
+        <!-- Category 2: Senator Wears -->
+        <div class="group relative rounded-2xl overflow-hidden border border-gold-500/20 bg-surface h-96 reveal-on-scroll">
+          <img src="assets/images/senator.png" alt="Senator Wears" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-5 text-center">
+            <span class="text-[10px] text-gold-400 tracking-widest uppercase font-bold">Native Classic</span>
+            <h3 class="font-heading text-lg font-bold text-white mt-1">Senator Wears</h3>
+            <button class="open-order-modal mt-3 text-xs gold-btn px-4 py-2 rounded-full w-full opacity-90 group-hover:opacity-100" data-title="Senator Wear Order">
+              Quick Order
+            </button>
+          </div>
+        </div>
+
+        <!-- Category 3: Agbada -->
+        <div class="group relative rounded-2xl overflow-hidden border border-gold-500/20 bg-surface h-96 reveal-on-scroll">
+          <img src="assets/images/agbada.png" alt="Agbada Attire" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-5 text-center">
+            <span class="text-[10px] text-gold-400 tracking-widest uppercase font-bold">Royal Heritage</span>
+            <h3 class="font-heading text-lg font-bold text-white mt-1">Agbada</h3>
+            <button class="open-order-modal mt-3 text-xs gold-btn px-4 py-2 rounded-full w-full opacity-90 group-hover:opacity-100" data-title="Regal Agbada Order">
+              Quick Order
+            </button>
+          </div>
+        </div>
+
+        <!-- Category 4: Kaftan -->
+        <div class="group relative rounded-2xl overflow-hidden border border-gold-500/20 bg-surface h-96 reveal-on-scroll">
+          <img src="assets/images/kaftan.png" alt="Kaftan Attire" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-5 text-center">
+            <span class="text-[10px] text-gold-400 tracking-widest uppercase font-bold">Modern Tailored</span>
+            <h3 class="font-heading text-lg font-bold text-white mt-1">Kaftan</h3>
+            <button class="open-order-modal mt-3 text-xs gold-btn px-4 py-2 rounded-full w-full opacity-90 group-hover:opacity-100" data-title="Kaftan Outfit Order">
+              Quick Order
+            </button>
+          </div>
+        </div>
+
+        <!-- Category 5: Casual Wears -->
+        <div class="group relative rounded-2xl overflow-hidden border border-gold-500/20 bg-surface h-96 reveal-on-scroll">
+          <img src="assets/images/casual.png" alt="Smart Casuals" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-5 text-center">
+            <span class="text-[10px] text-gold-400 tracking-widest uppercase font-bold">Daily Luxury</span>
+            <h3 class="font-heading text-lg font-bold text-white mt-1">Casual Wears</h3>
+            <button class="open-order-modal mt-3 text-xs gold-btn px-4 py-2 rounded-full w-full opacity-90 group-hover:opacity-100" data-title="Smart Casual Shirt Order">
+              Quick Order
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- NEW FEATURED LOOKBOOK GALLERY -->
+  <section class="py-20 bg-charcoal border-t border-gold-500/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal-on-scroll">
+        <span class="luxury-badge">Visual Gallery</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-3">
+          FEATURED <span class="gold-text-gradient">LOOKBOOK</span>
+        </h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Lookbook 1: Tuxedo -->
+        <div class="glass-card rounded-2xl overflow-hidden group">
+          <div class="h-80 overflow-hidden relative">
+            <img src="assets/images/tuxedo.png" alt="Double-Breasted Tuxedo" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4">
+              <span class="text-[10px] text-gold-400 uppercase font-bold tracking-widest">Red Carpet Line</span>
+              <h3 class="font-heading text-base font-bold text-white">Double-Breasted Tuxedo</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lookbook 2: White Senator -->
+        <div class="glass-card rounded-2xl overflow-hidden group">
+          <div class="h-80 overflow-hidden relative">
+            <img src="assets/images/senator_white.png" alt="Pristine White Senator" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4">
+              <span class="text-[10px] text-gold-400 uppercase font-bold tracking-widest">Contemporary Native</span>
+              <h3 class="font-heading text-base font-bold text-white">Pristine White Senator</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lookbook 3: Midnight Agbada -->
+        <div class="glass-card rounded-2xl overflow-hidden group">
+          <div class="h-80 overflow-hidden relative">
+            <img src="assets/images/agbada_navy.png" alt="Midnight Navy Agbada" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4">
+              <span class="text-[10px] text-gold-400 uppercase font-bold tracking-widest">Royal Attire</span>
+              <h3 class="font-heading text-base font-bold text-white">Midnight Navy Agbada</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lookbook 4: Emerald Kaftan -->
+        <div class="glass-card rounded-2xl overflow-hidden group">
+          <div class="h-80 overflow-hidden relative">
+            <img src="assets/images/kaftan_green.png" alt="Emerald Green Kaftan" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4">
+              <span class="text-[10px] text-gold-400 uppercase font-bold tracking-widest">Luxury Tailored</span>
+              <h3 class="font-heading text-base font-bold text-white">Emerald Green Kaftan</h3>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- HOW WE WORK SECTION (5 STEPS FROM FLYER) -->
+  <section class="py-20 bg-charcoal border-y border-gold-500/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal-on-scroll">
+        <span class="luxury-badge">Step By Step Process</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-3">
+          HOW WE <span class="gold-text-gradient">WORK</span>
+        </h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent mx-auto mt-4"></div>
+        <p class="text-zinc-400 text-sm mt-3">
+          From concept sketch to your final flawless fitting.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        
+        <!-- Step 1 -->
+        <div class="glass-card p-6 rounded-2xl text-center relative flex flex-col items-center reveal-on-scroll">
+          <div class="w-12 h-12 rounded-full bg-gold-500 text-black font-heading font-extrabold text-lg flex items-center justify-center mb-4 shadow-lg shadow-gold-500/20">
+            1
+          </div>
+          <h3 class="font-heading text-base font-bold text-white uppercase tracking-wider mb-2">
+            Consultation & Design
+          </h3>
+          <p class="text-zinc-400 text-xs leading-relaxed">
+            We discuss your style preferences, event requirements, and design concepts.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="glass-card p-6 rounded-2xl text-center relative flex flex-col items-center reveal-on-scroll">
+          <div class="w-12 h-12 rounded-full bg-gold-500 text-black font-heading font-extrabold text-lg flex items-center justify-center mb-4 shadow-lg shadow-gold-500/20">
+            2
+          </div>
+          <h3 class="font-heading text-base font-bold text-white uppercase tracking-wider mb-2">
+            Fabric Selection
+          </h3>
+          <p class="text-zinc-400 text-xs leading-relaxed">
+            Choose from our premium collection of cashmere, wool blends, and original African textiles.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="glass-card p-6 rounded-2xl text-center relative flex flex-col items-center reveal-on-scroll">
+          <div class="w-12 h-12 rounded-full bg-gold-500 text-black font-heading font-extrabold text-lg flex items-center justify-center mb-4 shadow-lg shadow-gold-500/20">
+            3
+          </div>
+          <h3 class="font-heading text-base font-bold text-white uppercase tracking-wider mb-2">
+            Precise Measurement
+          </h3>
+          <p class="text-zinc-400 text-xs leading-relaxed">
+            In-person or guided virtual measurement to capture your exact body posture & proportions.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="glass-card p-6 rounded-2xl text-center relative flex flex-col items-center reveal-on-scroll">
+          <div class="w-12 h-12 rounded-full bg-gold-500 text-black font-heading font-extrabold text-lg flex items-center justify-center mb-4 shadow-lg shadow-gold-500/20">
+            4
+          </div>
+          <h3 class="font-heading text-base font-bold text-white uppercase tracking-wider mb-2">
+            Expert Craftsmanship
+          </h3>
+          <p class="text-zinc-400 text-xs leading-relaxed">
+            Hand-cut patterns and meticulous sewing detailing by our seasoned master tailors.
+          </p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="glass-card p-6 rounded-2xl text-center relative flex flex-col items-center reveal-on-scroll">
+          <div class="w-12 h-12 rounded-full bg-gold-500 text-black font-heading font-extrabold text-lg flex items-center justify-center mb-4 shadow-lg shadow-gold-500/20">
+            5
+          </div>
+          <h3 class="font-heading text-base font-bold text-white uppercase tracking-wider mb-2">
+            Perfect Finished Wear
+          </h3>
+          <p class="text-zinc-400 text-xs leading-relaxed">
+            Final fitting review and nationwide delivery straight to your doorstep.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- INTERACTIVE BEFORE & AFTER TRANSFORMATION SECTION -->
+  <section class="py-20 bg-obsidian overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Text Column -->
+        <div class="lg:col-span-5 space-y-6 reveal-on-scroll">
+          <span class="luxury-badge">The Lerick Difference</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">
+            BEFORE & AFTER <br>
+            <span class="gold-text-gradient">FITTING TRANSFORMATION</span>
+          </h2>
+          <p class="text-zinc-300 text-sm leading-relaxed">
+            Off-the-rack clothes often sag, bunch up, and compromise your posture. At Lerick Fashion, our bespoke tailoring ensures a sharp, confidence-boosting fit every time.
+          </p>
+
+          <div class="space-y-3 pt-2">
+            <div class="flex items-center gap-3">
+              <div class="w-6 h-6 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <span class="text-sm font-semibold text-zinc-200">Customized shoulder & chest drop</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-6 h-6 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <span class="text-sm font-semibold text-zinc-200">No loose fabric or awkward bunching</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-6 h-6 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <span class="text-sm font-semibold text-zinc-200">Crisp embroidery & luxury finishing</span>
+            </div>
+          </div>
+
+          <div class="pt-4">
+            <p class="text-xs text-gold-400 font-bold tracking-widest uppercase mb-2">Drag slider to compare fit ➔</p>
+          </div>
+        </div>
+
+        <!-- Interactive Drag Slider Column -->
+        <div class="lg:col-span-7 flex justify-center reveal-on-scroll">
+          <div class="ba-container">
+            <!-- Background Image: AFTER (Tailored Navy Outfit) -->
+            <img src="assets/images/after.png" alt="After Lerick Tailored Outfit" class="ba-image">
+            
+            <!-- Overlay Image: BEFORE (Plain Ill-Fitting Shirt) -->
+            <div class="ba-overlay">
+              <img src="assets/images/before.png" alt="Before Tailoring Fit">
+            </div>
+
+            <!-- Slider Bar & Handle -->
+            <div class="ba-slider-handle">
+              <div class="ba-slider-button">
+                <i class="fa-solid fa-arrows-left-right text-sm"></i>
+              </div>
+            </div>
+
+            <!-- Labels -->
+            <div class="absolute top-4 left-4 bg-black/80 px-3 py-1 rounded text-xs font-bold text-zinc-400 border border-zinc-700">
+              BEFORE (Off-the-rack)
+            </div>
+            <div class="absolute top-4 right-4 bg-gold-500 px-3 py-1 rounded text-xs font-bold text-black shadow-lg">
+              AFTER (Lerick Fit)
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- WHY CHOOSE LERICK? SECTION -->
+  <section class="py-20 bg-charcoal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal-on-scroll">
+        <span class="luxury-badge">Our Commitment</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mt-3">
+          WHY CHOOSE <span class="gold-text-gradient">LERICK?</span>
+        </h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/30 flex-shrink-0 flex items-center justify-center text-gold-400 text-xl">
+            <i class="fa-solid fa-gem"></i>
+          </div>
+          <div>
+            <h3 class="font-heading text-base font-bold text-white">Premium Quality</h3>
+            <p class="text-zinc-400 text-xs mt-1">First-class fabrics, durable stitching, and high-grade accessories that stand the test of time.</p>
+          </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/30 flex-shrink-0 flex items-center justify-center text-gold-400 text-xl">
+            <i class="fa-solid fa-ruler-combined"></i>
+          </div>
+          <div>
+            <h3 class="font-heading text-base font-bold text-white">Perfect Fit Guarantee</h3>
+            <p class="text-zinc-400 text-xs mt-1">We tailor precisely to your unique measurements, guaranteeing comfort and elegance.</p>
+          </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/30 flex-shrink-0 flex items-center justify-center text-gold-400 text-xl">
+            <i class="fa-solid fa-sparkles"></i>
+          </div>
+          <div>
+            <h3 class="font-heading text-base font-bold text-white">Modern & Classy Designs</h3>
+            <p class="text-zinc-400 text-xs mt-1">Contemporary African cuts infused with timeless international sartorial elegance.</p>
+          </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/30 flex-shrink-0 flex items-center justify-center text-gold-400 text-xl">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div>
+            <h3 class="font-heading text-base font-bold text-white">Trusted & Reliable</h3>
+            <p class="text-zinc-400 text-xs mt-1">Prompt project turnaround times and transparent client communication for every order.</p>
+          </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/30 flex-shrink-0 flex items-center justify-center text-gold-400 text-xl">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <div>
+            <h3 class="font-heading text-base font-bold text-white">Nationwide Delivery</h3>
+            <p class="text-zinc-400 text-xs mt-1">Seamless door-to-door delivery across all 36 states in Nigeria and international shipping.</p>
+          </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/30 flex-shrink-0 flex items-center justify-center text-gold-400 text-xl">
+            <i class="fa-solid fa-bullhorn"></i>
+          </div>
+          <div>
+            <h3 class="font-heading text-base font-bold text-white">Style That Speaks</h3>
+            <p class="text-zinc-400 text-xs mt-1">Command respect and elevate your presence at every event with Lerick styling.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- CALL TO ACTION / DIRECT CONTACT BANNER -->
+  <section class="py-16 bg-gradient-to-r from-obsidian via-surface to-obsidian border-t border-gold-500/30 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
+      
+      <span class="text-xs font-bold text-gold-400 uppercase tracking-widest">ORDER / BOOK A STYLING SESSION</span>
+      
+      <h2 class="font-heading text-3xl sm:text-5xl font-extrabold text-white">
+        READY TO <span class="gold-text-gradient">LOOK SHARP & CONFIDENT?</span>
+      </h2>
+
+      <div class="inline-flex flex-col sm:flex-row items-center justify-center gap-4 bg-black/60 p-4 rounded-2xl border border-gold-500/40">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-full bg-emerald-500 text-black flex items-center justify-center text-2xl font-bold">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <div class="text-left">
+            <span class="text-[10px] text-zinc-400 uppercase tracking-wider block">Direct WhatsApp Line</span>
+            <a href="https://wa.me/2348148581058" target="_blank" class="text-xl sm:text-2xl font-extrabold text-white hover:text-gold-400 font-heading">
+              08148581058
+            </a>
+          </div>
+        </div>
+
+        <a href="https://wa.me/2348148581058?text=Hello%20Lerick%20Fashion,%20I%20want%20to%20place%20an%20order!" target="_blank" class="gold-btn px-6 py-3 rounded-xl text-xs uppercase tracking-widest font-bold">
+          Start Order Now
+        </a>
+      </div>
+
+      <div class="pt-4 flex flex-wrap justify-center items-center gap-8 text-xs text-zinc-400">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-location-dot text-gold-400"></i>
+          <span>Address: ISOKU, IJEBU, OGUN STATE</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-truck text-emerald-400"></i>
+          <span>Nationwide Delivery</span>
+        </div>
+      </div>
+
+      <p class="font-serif italic text-gold-300 text-base sm:text-lg pt-4 tracking-wide">
+        "FASHION IS TEMPORARY, STYLE IS LERICK."
+      </p>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-obsidian border-t border-zinc-800 text-zinc-400 text-xs py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="assets/images/logo.png" alt="Lerick Fashion" class="w-10 h-10 rounded-full border border-gold-500">
+            <span class="font-heading text-lg font-bold text-white gold-text-gradient">LERICK FASHION</span>
+          </div>
+          <p class="text-zinc-400 text-xs leading-relaxed">
+            Exquisite fashion, styling with precision, perfecting your look. High quality bespoke suits, native attires, Senator wears, Agbadas, and casuals.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold-500/20 pb-2">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-gold-400 transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-gold-400 transition-colors">About Us</a></li>
+            <li><a href="shop.html" class="hover:text-gold-400 transition-colors">Shop Catalog</a></li>
+            <li><a href="contact.html" class="hover:text-gold-400 transition-colors">Book Consultation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold-500/20 pb-2">Our Services</h4>
+          <ul class="space-y-2">
+            <li><span class="text-zinc-400">Bespoke Suit Tailoring</span></li>
+            <li><span class="text-zinc-400">Senator Wear & Kaftan</span></li>
+            <li><span class="text-zinc-400">Regal Agbada Outfits</span></li>
+            <li><span class="text-zinc-400">Custom Pattern Sourcing</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold-500/20 pb-2">Contact Info</h4>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-phone text-gold-400 mt-0.5"></i>
+              <span>08148581058</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-location-dot text-gold-400 mt-0.5"></i>
+              <span>Isoku, Ijebu, Ogun State, Nigeria</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-truck text-emerald-400 mt-0.5"></i>
+              <span>Nationwide & Global Delivery</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-zinc-800/80 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <p>© 2026 Lerick Fashion. All Rights Reserved.</p>
+        <p class="text-gold-400 font-serif italic">Styling with Precision, Perfecting Your Look.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ORDER & BOOKING MODAL -->
+  <div id="order-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="bg-surface border border-gold-500/40 rounded-2xl p-6 sm:p-8 max-w-lg w-full relative shadow-2xl">
+      <button id="close-modal-btn" class="absolute top-4 right-4 text-zinc-400 hover:text-white text-xl">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <span class="luxury-badge">Direct WhatsApp Order</span>
+        <h3 class="font-heading text-xl font-bold text-white mt-2" id="modal-item-title">
+          Bespoke Custom Apparel
+        </h3>
+        <p class="text-xs text-zinc-400 mt-1">Fill in details to open a pre-filled WhatsApp chat with our master stylist.</p>
+      </div>
+
+      <form id="order-form" class="space-y-4">
+        <div>
+          <label class="block text-xs text-zinc-300 font-bold uppercase tracking-wider mb-1">Your Full Name</label>
+          <input type="text" id="order-name" required placeholder="e.g. Chief Adebayo" class="w-full bg-charcoal border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-gold-500">
+        </div>
+
+        <div>
+          <label class="block text-xs text-zinc-300 font-bold uppercase tracking-wider mb-1">Phone / WhatsApp Number</label>
+          <input type="tel" id="order-phone" required placeholder="e.g. 08012345678" class="w-full bg-charcoal border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-gold-500">
+        </div>
+
+        <div>
+          <label class="block text-xs text-zinc-300 font-bold uppercase tracking-wider mb-1">Preferred Outfit Style</label>
+          <select id="order-style" class="w-full bg-charcoal border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-gold-500">
+            <option value="Bespoke Suit">Bespoke Suit & Formal Wear</option>
+            <option value="Senator Wear">Senator Wear</option>
+            <option value="Agbada Outfit">Grand Agbada</option>
+            <option value="Kaftan">Custom Kaftan</option>
+            <option value="Smart Casual">Smart Casuals</option>
+            <option value="Styling Consultation">Wardrobe Consultation</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs text-zinc-300 font-bold uppercase tracking-wider mb-1">Measurements / Notes / Specific Requests</label>
+          <textarea id="order-notes" rows="3" placeholder="Enter chest size, length, fabric preference, or preferred event date..." class="w-full bg-charcoal border border-zinc-700 rounded-lg px-4 py-2.5 text-sm text-white focus:outline-none focus:border-gold-500"></textarea>
+        </div>
+
+        <button type="submit" class="gold-btn w-full py-3.5 rounded-xl font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>Send Order to WhatsApp (08148581058)</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

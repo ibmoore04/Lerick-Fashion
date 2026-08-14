@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us & Book Styling Session | Lerick Fashion Ijebu Ogun State</title>
+  <meta name="description" content="Book a bespoke tailoring styling session or order custom menswear with Lerick Fashion. Call/WhatsApp 08148581058. Located at Isoku, Ijebu, Ogun State. Nationwide delivery.">
+  
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (typeof tailwind !== 'undefined') {
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: {
+                300: '#F5E095',
+                400: '#F3E5AB',
+                500: '#D4AF37',
+                600: '#AA7C11',
+                700: '#8C620A',
+              },
+              obsidian: '#08080a',
+              charcoal: '#121216',
+              surface: '#1a1a22'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-obsidian text-zinc-100 antialiased selection:bg-gold-500 selection:text-black">
+
+  <!-- NAVIGATION HEADER -->
+  <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-2.5 bg-obsidian/90 backdrop-blur-md border-b border-gold-500/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-full overflow-hidden border border-gold-500/40 p-0.5 group-hover:border-gold-500 transition-all duration-300 shadow-lg shadow-gold-500/10">
+          <img src="assets/images/logo.png" alt="Lerick Fashion Logo" class="w-full h-full object-cover rounded-full">
+        </div>
+        <div>
+          <span class="font-heading text-lg sm:text-xl font-bold tracking-wider gold-text-gradient block leading-none">LERICK</span>
+          <span class="text-[8px] sm:text-[9px] tracking-[0.2em] text-gold-400/80 font-sans uppercase font-medium">Styling | Apparel Design</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-zinc-300 hover:text-gold-400 text-sm tracking-wide transition-colors">Home</a>
+        <a href="about.html" class="text-zinc-300 hover:text-gold-400 text-sm tracking-wide transition-colors">About</a>
+        <a href="shop.html" class="text-zinc-300 hover:text-gold-400 text-sm tracking-wide transition-colors">Shop</a>
+        <a href="contact.html" class="text-gold-400 font-semibold text-sm tracking-wide transition-colors">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-4">
+        <a href="https://wa.me/2348148581058?text=Hello%20Lerick%20Fashion,%20I%20would%20like%20to%20book%20a%20styling%20session!" target="_blank" class="gold-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-wider flex items-center gap-2">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+          <span>Book Session</span>
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden text-zinc-300 hover:text-gold-400 text-2xl focus:outline-none">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div id="mobile-nav" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-xl hidden flex-col justify-between p-8">
+    <div class="flex items-center justify-between border-b border-gold-500/20 pb-6">
+      <div class="flex items-center gap-3">
+        <img src="assets/images/logo.png" alt="Lerick Fashion" class="w-10 h-10 rounded-full border border-gold-500">
+        <span class="font-heading text-lg font-bold gold-text-gradient">LERICK FASHION</span>
+      </div>
+      <button id="close-menu-btn" class="text-zinc-400 hover:text-gold-400 text-2xl">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="flex flex-col gap-6 my-auto text-center">
+      <a href="index.html" class="font-heading text-2xl text-zinc-200">Home</a>
+      <a href="about.html" class="font-heading text-2xl text-zinc-200">About</a>
+      <a href="shop.html" class="font-heading text-2xl text-zinc-200">Shop</a>
+      <a href="contact.html" class="font-heading text-2xl text-gold-400 font-bold">Contact</a>
+    </div>
+    <div class="flex flex-col gap-4 border-t border-gold-500/20 pt-6 text-center">
+      <a href="tel:08148581058" class="text-zinc-400 text-sm flex items-center justify-center gap-2">
+        <i class="fa-solid fa-phone text-gold-400"></i> 08148581058
+      </a>
+      <a href="https://wa.me/2348148581058" target="_blank" class="gold-btn py-3 rounded-xl text-xs uppercase tracking-wider">
+        Book Styling Session
+      </a>
+    </div>
+  </div>
+
+
+  <!-- CONTACT HERO BANNER -->
+  <section class="pt-36 pb-16 bg-gradient-to-b from-charcoal via-obsidian to-obsidian border-b border-gold-500/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal-on-scroll">
+      <span class="luxury-badge">Get In Touch</span>
+      <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-white mt-4">
+        BOOK A <span class="gold-text-gradient">STYLING SESSION</span>
+      </h1>
+      <p class="text-zinc-400 text-sm sm:text-base mt-2 max-w-xl mx-auto">
+        Have questions about fabric, measurement guides, or custom wedding outfits? Connect directly with our team.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- CONTACT DETAILS & FORM SECTION -->
+  <section class="py-16 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Left: Contact Details Cards -->
+        <div class="lg:col-span-5 space-y-6 reveal-on-scroll">
+          
+          <div class="glass-card p-6 rounded-2xl border border-gold-500/30 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 flex-shrink-0 flex items-center justify-center text-2xl">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div>
+              <span class="text-xs text-zinc-400 uppercase font-bold tracking-wider">Call / WhatsApp Line</span>
+              <h3 class="font-heading text-xl font-bold text-white mt-1">08148581058</h3>
+              <p class="text-xs text-zinc-400 mt-1">Available for quick chat & instant order placements.</p>
+              <a href="https://wa.me/2348148581058" target="_blank" class="inline-flex items-center gap-2 text-xs text-emerald-400 font-bold mt-3 hover:underline">
+                <span>Open WhatsApp Chat</span> <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="glass-card p-6 rounded-2xl border border-gold-500/30 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-gold-500/20 text-gold-400 border border-gold-500/40 flex-shrink-0 flex items-center justify-center text-2xl">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <span class="text-xs text-zinc-400 uppercase font-bold tracking-wider">Studio Location</span>
+              <h3 class="font-heading text-lg font-bold text-white mt-1">Isoku, Ijebu, Ogun State</h3>
+              <p class="text-xs text-zinc-400 mt-1">Visit our studio workshop for physical fittings & consultations.</p>
+            </div>
+          </div>
+
+          <div class="glass-card p-6 rounded-2xl border border-gold-500/30 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-gold-500/20 text-gold-400 border border-gold-500/40 flex-shrink-0 flex items-center justify-center text-2xl">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <div>
+              <span class="text-xs text-zinc-400 uppercase font-bold tracking-wider">Nationwide Logistics</span>
+              <h3 class="font-heading text-lg font-bold text-white mt-1">Door-to-Door Delivery</h3>
+              <p class="text-xs text-zinc-400 mt-1">Fast shipping across all 36 Nigerian states and international destinations.</p>
+            </div>
+          </div>
+
+          <!-- Studio Operating Hours Card -->
+          <div class="p-6 rounded-2xl bg-surface border border-zinc-800">
+            <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-3">Operating Hours</h4>
+            <div class="space-y-2 text-xs text-zinc-300">
+              <div class="flex justify-between">
+                <span>Monday - Saturday:</span>
+                <span class="font-semibold text-gold-400">8:00 AM - 7:00 PM</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Sunday:</span>
+                <span class="font-semibold text-zinc-400">By Appointment</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Styling Session Booking Form -->
+        <div class="lg:col-span-7 glass-panel p-8 rounded-2xl border border-gold-500/30 reveal-on-scroll">
+          <div class="mb-6">
+            <span class="luxury-badge">Instant Booking</span>
+            <h2 class="font-heading text-2xl font-bold text-white mt-2">
+              RESERVE YOUR <span class="gold-text-gradient">STYLING SESSION</span>
+            </h2>
+            <p class="text-xs text-zinc-400 mt-1">Submitting this form connects you directly to our lead stylist via WhatsApp.</p>
+          </div>
+
+          <form id="contact-booking-form" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs text-zinc-300 font-bold uppercase tracking-wider mb-1">Full Name *</label>
+                <input type="text" id="contact-name" required placeholder="e.g. Chief Adeleke" class="w-full bg-charcoal border border-zinc-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-500">
+              </div>
+              <div>
+                <label class="block text-xs text-zinc-300 font-bold uppercase tracking-wider mb-1">Phone / WhatsApp Number *</label>
+                <input type="tel" id="contact-phone" required placeholder="e.g. 08148581058" class="w-full bg-charcoal border border-zinc-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-500">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs text-zinc-300 font-bold uppercase tracking-wider mb-1">Service Required</label>
+                <select id="contact-service" class="w-full bg-charcoal border border-zinc-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-500">
+                  <option value="Bespoke Suit">Bespoke Suit & Formal Wear</option>
+                  <option value="Senator Wear">Senator Wear</option>
+                  <option value="Regal Agbada">Grand Agbada Attire</option>
+                  <option value="Kaftan Outfit">Custom Kaftan</option>
+                  <option value="Smart Casuals">Smart Casuals</option>
+                  <option value="Wardrobe Audit">Wardrobe Audit & Consultation</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs text-zinc-300 font-bold uppercase tracking-wider mb-1">Consultation Mode</label>
+                <select id="contact-mode" class="w-full bg-charcoal border border-zinc-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-500">
+                  <option value="Virtual Consultation (Video / Phone)">Virtual Consultation (Phone / Video)</option>
+                  <option value="In-Person Visit (Studio at Ijebu)">In-Person Studio Visit (Isoku, Ijebu)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs text-zinc-300 font-bold uppercase tracking-wider mb-1">Specific Measurements or Event Date Details</label>
+              <textarea id="contact-message" rows="4" placeholder="Let us know your event date, color theme, fabric choice, or body measurements..." class="w-full bg-charcoal border border-zinc-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-500"></textarea>
+            </div>
+
+            <button type="submit" class="gold-btn w-full py-4 rounded-xl font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>Book Session via WhatsApp (08148581058)</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FREQUENTLY ASKED QUESTIONS (FAQ) ACCORDION -->
+  <section class="py-20 bg-charcoal border-t border-gold-500/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12 reveal-on-scroll">
+        <span class="luxury-badge">Got Questions?</span>
+        <h2 class="font-heading text-3xl font-bold text-white mt-3">
+          FREQUENTLY ASKED <span class="gold-text-gradient">QUESTIONS</span>
+        </h2>
+      </div>
+
+      <div class="space-y-4">
+        
+        <!-- FAQ 1 -->
+        <div class="glass-card rounded-xl overflow-hidden border border-zinc-800">
+          <button class="faq-header w-full p-5 text-left flex items-center justify-between text-white font-bold text-sm hover:text-gold-400 transition-colors">
+            <span>1. How do I send my measurements if I live outside Ogun State or abroad?</span>
+            <i class="faq-icon fa-solid fa-chevron-down text-gold-400 transition-transform duration-300"></i>
+          </button>
+          <div class="hidden p-5 pt-0 text-xs text-zinc-400 leading-relaxed border-t border-zinc-800/50">
+            We provide a step-by-step video measurement guide over WhatsApp. Alternatively, you can send us the measurements from a local tailor or send an existing well-fitting outfit to our Ijebu studio for cloning.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="glass-card rounded-xl overflow-hidden border border-zinc-800">
+          <button class="faq-header w-full p-5 text-left flex items-center justify-between text-white font-bold text-sm hover:text-gold-400 transition-colors">
+            <span>2. What is the typical turnaround time for orders?</span>
+            <i class="faq-icon fa-solid fa-chevron-down text-gold-400 transition-transform duration-300"></i>
+          </button>
+          <div class="hidden p-5 pt-0 text-xs text-zinc-400 leading-relaxed border-t border-zinc-800/50">
+            Standard turnaround time is 3 to 5 business days for Senator wears & Kaftans, and 5 to 7 days for Bespoke Suits and embroidered Agbada sets. Express emergency tailoring is available upon request.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="glass-card rounded-xl overflow-hidden border border-zinc-800">
+          <button class="faq-header w-full p-5 text-left flex items-center justify-between text-white font-bold text-sm hover:text-gold-400 transition-colors">
+            <span>3. Can I bring my own fabric for tailoring?</span>
+            <i class="faq-icon fa-solid fa-chevron-down text-gold-400 transition-transform duration-300"></i>
+          </button>
+          <div class="hidden p-5 pt-0 text-xs text-zinc-400 leading-relaxed border-t border-zinc-800/50">
+            Yes! You can deliver your fabric to our Isoku studio or ship it to us. We also stock a curated selection of premium cashmere, wool blends, and original native fabrics.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="glass-card rounded-xl overflow-hidden border border-zinc-800">
+          <button class="faq-header w-full p-5 text-left flex items-center justify-between text-white font-bold text-sm hover:text-gold-400 transition-colors">
+            <span>4. How does delivery work across Nigeria?</span>
+            <i class="faq-icon fa-solid fa-chevron-down text-gold-400 transition-transform duration-300"></i>
+          </button>
+          <div class="hidden p-5 pt-0 text-xs text-zinc-400 leading-relaxed border-t border-zinc-800/50">
+            We partner with trusted logistics services (DHL, GIG Logistics, Peace Mass) to deliver safely to your doorstep anywhere in Nigeria or internationally.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-obsidian border-t border-zinc-800 text-zinc-400 text-xs py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="assets/images/logo.png" alt="Lerick Fashion" class="w-10 h-10 rounded-full border border-gold-500">
+            <span class="font-heading text-lg font-bold text-white gold-text-gradient">LERICK FASHION</span>
+          </div>
+          <p class="text-zinc-400 text-xs leading-relaxed">
+            Exquisite fashion, styling with precision, perfecting your look. High quality bespoke suits, native attires, Senator wears, Agbadas, and casuals.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold-500/20 pb-2">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-gold-400 transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-gold-400 transition-colors">About Us</a></li>
+            <li><a href="shop.html" class="hover:text-gold-400 transition-colors">Shop Catalog</a></li>
+            <li><a href="contact.html" class="hover:text-gold-400 transition-colors">Book Consultation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold-500/20 pb-2">Our Services</h4>
+          <ul class="space-y-2">
+            <li><span class="text-zinc-400">Bespoke Suit Tailoring</span></li>
+            <li><span class="text-zinc-400">Senator Wear & Kaftan</span></li>
+            <li><span class="text-zinc-400">Regal Agbada Outfits</span></li>
+            <li><span class="text-zinc-400">Custom Pattern Sourcing</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-sm font-bold text-white uppercase tracking-wider mb-4 border-b border-gold-500/20 pb-2">Contact Info</h4>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-phone text-gold-400 mt-0.5"></i>
+              <span>08148581058</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-location-dot text-gold-400 mt-0.5"></i>
+              <span>Isoku, Ijebu, Ogun State, Nigeria</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-truck text-emerald-400 mt-0.5"></i>
+              <span>Nationwide & Global Delivery</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-zinc-800/80 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <p>© 2026 Lerick Fashion. All Rights Reserved.</p>
+        <p class="text-gold-400 font-serif italic">Styling with Precision, Perfecting Your Look.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Contact Page Form Submission Handler
+    const contactForm = document.getElementById('contact-booking-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value;
+        const phone = document.getElementById('contact-phone').value;
+        const service = document.getElementById('contact-service').value;
+        const mode = document.getElementById('contact-mode').value;
+        const msg = document.getElementById('contact-message').value;
+
+        const whatsappNumber = '2348148581058';
+        const textMessage = `Hello Lerick Fashion! 👋%0A%0AI would like to book a styling session / consultation:%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Service:* ${encodeURIComponent(service)}%0A*Consultation Mode:* ${encodeURIComponent(mode)}%0A*Details:* ${encodeURIComponent(msg)}%0A%0AThank you!`;
+
+        window.open(`https://wa.me/${whatsappNumber}?text=${textMessage}`, '_blank');
+      });
+    }
+  </script>
+</body>
+</html>
