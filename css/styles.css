@@ -1,14 +1,34 @@
 /* ==========================================================================
-   LERICK FASHION - LUXURY DESIGN SYSTEM & STYLES
+   LERICK FASHION - LUXURY DESIGN SYSTEM & THEME TOKENS
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
 
-:root {
-  --color-obsidian: #08080a;
-  --color-charcoal: #121216;
-  --color-surface: #1a1a22;
-  --color-surface-hover: #242430;
+/* ==========================================================================
+   1. DESIGN TOKENS (DARK & LIGHT MODE)
+   ========================================================================== */
+
+/* Dark Theme (Default Luxury Obsidian) */
+:root,
+[data-theme="dark"] {
+  --bg-primary: #08080a;
+  --bg-secondary: #121216;
+  --bg-surface: #1a1a22;
+  --bg-surface-hover: #242430;
+  --bg-glass: rgba(18, 18, 22, 0.85);
+  --bg-glass-card: rgba(26, 26, 34, 0.7);
+  --bg-modal: #121216;
+  
+  --border-subtle: rgba(212, 175, 55, 0.18);
+  --border-strong: rgba(212, 175, 55, 0.45);
+  --border-neutral: rgba(255, 255, 255, 0.1);
+
+  --text-primary: #F8F5E4;
+  --text-secondary: #D4AF37;
+  --text-muted: #9CA3AF;
+  --text-body: #D1D5DB;
+  --text-heading: #FFFFFF;
+  --text-inverse: #08080a;
   
   --gold-primary: #D4AF37;
   --gold-light: #F3E5AB;
@@ -16,48 +36,143 @@
   --gold-metallic: linear-gradient(135deg, #BF953F 0%, #FCF6BA 25%, #B38728 50%, #FBF5B7 75%, #AA771C 100%);
   --gold-glow: rgba(212, 175, 55, 0.25);
   
+  --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.5);
+  --nav-bg: rgba(8, 8, 10, 0.92);
+  --footer-bg: #08080a;
+  
+  --input-bg: #1a1a22;
+  --input-border: rgba(212, 175, 55, 0.25);
+  --input-text: #FFFFFF;
+  --input-placeholder: #9CA3AF;
+  
+  --badge-bg: rgba(212, 175, 55, 0.1);
+  --badge-border: rgba(212, 175, 55, 0.3);
+  --badge-text: #F3E5AB;
+
+  --filter-btn-bg: #18181b;
+  --filter-btn-text: #F3E5AB;
+  --filter-btn-active-bg: #D4AF37;
+  --filter-btn-active-text: #08080a;
+
+  --theme-toggle-bg: rgba(212, 175, 55, 0.1);
+  --theme-toggle-border: rgba(212, 175, 55, 0.3);
+  --theme-toggle-text: #F3E5AB;
+}
+
+/* Light Theme (Clean Luxury Ivory & Charcoal Editorial) */
+[data-theme="light"] {
+  --bg-primary: #FAFAF7;
+  --bg-secondary: #F0F0EA;
+  --bg-surface: #FFFFFF;
+  --bg-surface-hover: #F7F7F2;
+  --bg-glass: rgba(255, 255, 255, 0.92);
+  --bg-glass-card: rgba(255, 255, 255, 0.9);
+  --bg-modal: #FFFFFF;
+  
+  --border-subtle: rgba(170, 124, 17, 0.22);
+  --border-strong: rgba(170, 124, 17, 0.55);
+  --border-neutral: rgba(0, 0, 0, 0.12);
+
+  --text-primary: #121216;
+  --text-secondary: #8C620A;
+  --text-muted: #52525B;
+  --text-body: #27272A;
+  --text-heading: #09090b;
+  --text-inverse: #FFFFFF;
+  
+  --gold-primary: #9E7412;
+  --gold-light: #B38728;
+  --gold-dark: #735106;
+  --gold-metallic: linear-gradient(135deg, #AA771C 0%, #D4AF37 35%, #B38728 70%, #8C620A 100%);
+  --gold-glow: rgba(170, 124, 17, 0.15);
+  
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.07);
+  --nav-bg: rgba(250, 250, 247, 0.95);
+  --footer-bg: #121216;
+  
+  --input-bg: #F0F0EA;
+  --input-border: rgba(170, 124, 17, 0.3);
+  --input-text: #121216;
+  --input-placeholder: #71717A;
+  
+  --badge-bg: rgba(170, 124, 17, 0.08);
+  --badge-border: rgba(170, 124, 17, 0.25);
+  --badge-text: #735106;
+
+  --filter-btn-bg: #E4E4E7;
+  --filter-btn-text: #27272A;
+  --filter-btn-active-bg: #121216;
+  --filter-btn-active-text: #FAFAF7;
+
+  --theme-toggle-bg: rgba(18, 18, 22, 0.05);
+  --theme-toggle-border: rgba(170, 124, 17, 0.3);
+  --theme-toggle-text: #121216;
+}
+
+:root {
   --font-heading: 'Cinzel', 'Playfair Display', Georgia, serif;
   --font-serif: 'Playfair Display', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 }
 
-/* Base Reset & Background */
+/* ==========================================================================
+   2. BASE RESET & SMOOTH TRANSITIONS
+   ========================================================================== */
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* Smooth Theme Transitions */
 html {
   scroll-behavior: smooth;
   font-family: var(--font-sans);
-  background-color: var(--color-obsidian) !important;
-  color: #F8F5E4 !important;
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
   min-height: 100vh;
   overflow-x: hidden;
   overflow-y: scroll !important;
   -webkit-overflow-scrolling: touch;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 body {
-  background-color: var(--color-obsidian) !important;
-  color: #F8F5E4 !important;
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
   min-height: 100vh;
   overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-/* Custom Gold Metallic Scrollbar - Desktop & Mobile Viewports */
+/* Theme-Aware Hero & Section Backgrounds */
+.theme-hero-gradient {
+  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 50%, var(--bg-primary) 100%) !important;
+}
+
+.theme-cta-gradient {
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 50%, var(--bg-primary) 100%) !important;
+}
+
+/* Override Static Tailwind Gradient Utilities for Full Theme Sync */
+.bg-gradient-to-b.from-obsidian,
+.bg-gradient-to-b.from-charcoal,
+.bg-gradient-to-r.from-obsidian {
+  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 50%, var(--bg-primary) 100%) !important;
+}
+
+/* Custom Gold Metallic Scrollbar */
 ::-webkit-scrollbar {
   width: 8px !important;
   height: 8px !important;
-  background-color: #08080a !important;
+  background-color: var(--bg-primary) !important;
   -webkit-appearance: none !important;
 }
 
 ::-webkit-scrollbar-track {
-  background-color: #08080a !important;
-  background: #08080a !important;
-  border-left: 1px solid rgba(212, 175, 55, 0.15) !important;
+  background-color: var(--bg-primary) !important;
+  border-left: 1px solid var(--border-subtle) !important;
 }
 
 ::-webkit-scrollbar-thumb {
@@ -75,10 +190,13 @@ body {
 }
 
 ::-webkit-scrollbar-corner {
-  background: #08080a !important;
+  background: var(--bg-primary) !important;
 }
 
-/* Typography Helpers */
+/* ==========================================================================
+   3. TYPOGRAPHY & TEXT UTILITIES
+   ========================================================================== */
+
 .font-heading {
   font-family: var(--font-heading) !important;
 }
@@ -89,35 +207,71 @@ body {
   font-family: var(--font-sans) !important;
 }
 
-/* Metallic Gold Gradients & Text */
 .gold-text-gradient {
   background: linear-gradient(135deg, #FFF0B0 0%, #D4AF37 40%, #AA7C11 80%, #F5E095 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  color: #D4AF37; /* Fallback */
+  color: var(--gold-primary);
 }
 
-.gold-gradient-bg {
-  background: var(--gold-metallic);
+[data-theme="light"] .gold-text-gradient {
+  background: linear-gradient(135deg, #8C620A 0%, #B38728 40%, #D4AF37 80%, #735106 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: #8C620A;
 }
 
-.gold-border {
-  border: 1px solid rgba(212, 175, 55, 0.3);
+/* Brand Tagline Subtitle */
+.brand-tagline {
+  color: rgba(243, 229, 171, 0.85);
 }
 
-.gold-border-glow:hover {
-  border-color: var(--gold-primary);
-  box-shadow: 0 0 20px var(--gold-glow);
+[data-theme="light"] .brand-tagline {
+  color: #8C620A !important;
+  font-weight: 700 !important;
 }
+
+/* Color Mappings */
+.text-white { color: var(--text-heading) !important; }
+.text-zinc-100 { color: var(--text-primary) !important; }
+.text-zinc-200 { color: var(--text-primary) !important; }
+.text-zinc-300 { color: var(--text-body) !important; }
+.text-zinc-400 { color: var(--text-muted) !important; }
+.text-zinc-500 { color: var(--text-muted) !important; }
+.text-gold-300 { color: var(--gold-light) !important; }
+.text-gold-400 { color: var(--gold-primary) !important; }
+.text-gold-500 { color: var(--gold-primary) !important; }
+
+/* Text Over Photo Overlays (Must Stay White in Both Themes) */
+.overlay-text-white {
+  color: #FFFFFF !important;
+}
+
+/* Background Mappings */
+.bg-obsidian { background-color: var(--bg-primary) !important; }
+.bg-charcoal { background-color: var(--bg-secondary) !important; }
+.bg-surface { background-color: var(--bg-surface) !important; }
+
+.border-zinc-700 { border-color: var(--border-subtle) !important; }
+.border-zinc-800 { border-color: var(--border-neutral) !important; }
+.border-gold-500\/10 { border-color: var(--border-subtle) !important; }
+.border-gold-500\/20 { border-color: var(--border-subtle) !important; }
+.border-gold-500\/30 { border-color: var(--border-strong) !important; }
+.border-gold-500\/40 { border-color: var(--border-strong) !important; }
+
+/* ==========================================================================
+   4. BUTTONS & UI COMPONENTS
+   ========================================================================== */
 
 .gold-btn {
-  background: linear-gradient(135deg, #BF953F 0%, #FCF6BA 30%, #B38728 70%, #AA771C 100%) !important;
+  background: var(--gold-metallic) !important;
   color: #08080a !important;
   font-weight: 700;
   letter-spacing: 0.05em;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 4px 15px rgba(170, 119, 28, 0.3);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(170, 119, 28, 0.25);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -128,14 +282,14 @@ body {
 
 .gold-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 25px rgba(212, 175, 55, 0.5);
-  filter: brightness(1.1);
+  box-shadow: 0 6px 25px rgba(212, 175, 55, 0.45);
+  filter: brightness(1.08);
 }
 
 .outline-gold-btn {
   border: 1px solid var(--gold-primary) !important;
-  color: var(--gold-light) !important;
-  transition: all 0.3s ease;
+  color: var(--text-primary) !important;
+  transition: all 0.25s ease;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -145,64 +299,108 @@ body {
 }
 
 .outline-gold-btn:hover {
-  background: rgba(212, 175, 55, 0.1) !important;
+  background: var(--badge-bg) !important;
   box-shadow: 0 0 15px var(--gold-glow);
-  color: #FFF !important;
+  color: var(--gold-primary) !important;
 }
 
-/* Glassmorphism Styling */
+/* Glassmorphism Styling (Theme Aware) */
 .glass-panel {
-  background: rgba(18, 18, 22, 0.85);
+  background: var(--bg-glass) !important;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(212, 175, 55, 0.18);
+  border: 1px solid var(--border-subtle) !important;
 }
 
 .glass-card {
-  background: rgba(26, 26, 34, 0.7);
+  background: var(--bg-glass-card) !important;
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(212, 175, 55, 0.15);
-  transition: all 0.4s ease;
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.25s ease;
 }
 
 .glass-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(212, 175, 55, 0.4);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(212, 175, 55, 0.15);
+  border-color: var(--border-strong) !important;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
 }
 
-/* Animations */
-@keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-8px); }
+/* Badge Styles */
+.luxury-badge {
+  background: var(--badge-bg) !important;
+  border: 1px solid var(--badge-border) !important;
+  color: var(--badge-text) !important;
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
 }
 
-.animate-float {
-  animation: float 4s ease-in-out infinite;
+/* Theme Toggle Button UI */
+.theme-toggle-btn {
+  background: var(--theme-toggle-bg);
+  border: 1px solid var(--theme-toggle-border);
+  color: var(--theme-toggle-text);
+  border-radius: 9999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  user-select: none;
 }
 
-@keyframes pulseGlow {
-  0%, 100% { opacity: 0.4; }
-  50% { opacity: 0.8; }
+.theme-toggle-btn:hover {
+  transform: scale(1.08);
+  border-color: var(--gold-primary);
+  box-shadow: 0 0 12px var(--gold-glow);
 }
 
-.animate-pulse-glow {
-  animation: pulseGlow 3s infinite ease-in-out;
+.theme-toggle-btn:focus-visible {
+  outline: 2px solid var(--gold-primary);
+  outline-offset: 2px;
 }
 
-/* Reveal on Scroll Elements */
-.reveal-on-scroll {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+/* ==========================================================================
+   5. HEADER & MOBILE MENU
+   ========================================================================== */
+
+header#main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  background-color: var(--nav-bg) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle) !important;
+  transition: background-color 0.25s ease, border-color 0.25s ease, padding 0.3s ease;
 }
 
-.reveal-on-scroll.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+header#main-header > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0.5rem 1.5rem !important;
 }
 
-/* Interactive Before & After Slider */
+#mobile-nav {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* ==========================================================================
+   6. INTERACTIVE BEFORE & AFTER SLIDER
+   ========================================================================== */
+
 .ba-container {
   position: relative;
   width: 100%;
@@ -210,8 +408,8 @@ body {
   height: 480px;
   overflow: hidden;
   border-radius: 1rem;
-  border: 1px solid rgba(212, 175, 55, 0.3);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-card);
   user-select: none;
   touch-action: none;
 }
@@ -264,7 +462,7 @@ body {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: var(--color-obsidian);
+  background: var(--bg-primary);
   border: 2px solid var(--gold-primary);
   display: flex;
   align-items: center;
@@ -273,56 +471,79 @@ body {
   box-shadow: 0 0 15px var(--gold-glow);
 }
 
-/* Badge Styles */
-.luxury-badge {
-  background: rgba(212, 175, 55, 0.1);
-  border: 1px solid rgba(212, 175, 55, 0.3);
-  color: var(--gold-light);
-  padding: 0.35rem 0.85rem;
-  border-radius: 9999px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  display: inline-flex;
-  align-items: center;
+/* ==========================================================================
+   7. MODALS & FORMS
+   ========================================================================== */
+
+#order-modal > div {
+  background-color: var(--bg-modal) !important;
+  border: 1px solid var(--border-strong) !important;
+  color: var(--text-primary) !important;
+  box-shadow: var(--shadow-card);
 }
 
-/* Full Fallback Layout Utilities for Desktop & Mobile */
-.bg-obsidian { background-color: var(--color-obsidian) !important; }
-.bg-charcoal { background-color: var(--color-charcoal) !important; }
-.bg-surface { background-color: var(--color-surface) !important; }
-
-/* Structural Navigation Fixes */
-header#main-header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 50;
-  background-color: rgba(8, 8, 10, 0.95) !important;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+#order-modal input,
+#order-modal select,
+#order-modal textarea,
+#contact-booking-form input,
+#contact-booking-form select,
+#contact-booking-form textarea {
+  background-color: var(--input-bg) !important;
+  border: 1px solid var(--input-border) !important;
+  color: var(--input-text) !important;
 }
 
-header#main-header > div {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0.5rem 1rem !important;
+#order-modal input::placeholder,
+#order-modal textarea::placeholder,
+#contact-booking-form input::placeholder,
+#contact-booking-form textarea::placeholder {
+  color: var(--input-placeholder) !important;
 }
 
-/* Ensure Logo & Navigation layout */
-a.group {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  text-decoration: none;
+/* ==========================================================================
+   8. FOOTER
+   ========================================================================== */
+
+footer {
+  background-color: var(--footer-bg) !important;
+  color: #9CA3AF !important;
+  border-top: 1px solid var(--border-neutral) !important;
 }
 
+/* ==========================================================================
+   9. ANIMATIONS
+   ========================================================================== */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Ensure Desktop Nav Link display */
 nav.hidden {
   display: flex !important;
   align-items: center;

@@ -1,8 +1,83 @@
 /* ==========================================================================
-   LERICK FASHION - INTERACTIVE JAVASCRIPT
+   LERICK FASHION - INTERACTIVE JAVASCRIPT & THEME SYSTEM
    ========================================================================== */
 
+// 0. Centralized Theme State & Initialization
+const ThemeManager = {
+  STORAGE_KEY: 'lerick-theme',
+
+  getStoredTheme() {
+    return localStorage.getItem(this.STORAGE_KEY);
+  },
+
+  getSystemTheme() {
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'dark';
+  },
+
+  getCurrentTheme() {
+    return document.documentElement.getAttribute('data-theme') || this.getStoredTheme() || this.getSystemTheme();
+  },
+
+  setTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem(this.STORAGE_KEY, theme);
+    this.updateToggleUI(theme);
+  },
+
+  toggleTheme() {
+    const nextTheme = this.getCurrentTheme() === 'dark' ? 'light' : 'dark';
+    this.setTheme(nextTheme);
+  },
+
+  updateToggleUI(theme) {
+    const isDark = theme === 'dark';
+    const toggleBtns = document.querySelectorAll('.theme-toggle-btn');
+
+    toggleBtns.forEach(btn => {
+      const icon = btn.querySelector('.theme-icon');
+      const textSpan = btn.querySelector('.theme-toggle-text');
+
+      if (icon) {
+        icon.className = `theme-icon fa-solid ${isDark ? 'fa-sun text-amber-400' : 'fa-moon text-amber-600'} transition-transform duration-300`;
+      }
+      if (textSpan) {
+        textSpan.innerText = isDark ? 'Light Mode' : 'Dark Mode';
+      }
+      btn.setAttribute('aria-label', `Switch to ${isDark ? 'Light' : 'Dark'} Mode`);
+      btn.setAttribute('title', `Switch to ${isDark ? 'Light' : 'Dark'} Mode`);
+    });
+  },
+
+  init() {
+    const initialTheme = this.getStoredTheme() || this.getSystemTheme();
+    document.documentElement.setAttribute('data-theme', initialTheme);
+    this.updateToggleUI(initialTheme);
+
+    // Bind click events to all theme toggles
+    document.addEventListener('click', (e) => {
+      const btn = e.target.closest('.theme-toggle-btn');
+      if (btn) {
+        e.preventDefault();
+        this.toggleTheme();
+      }
+    });
+
+    // Listen for system theme changes if user hasn't explicitly chosen
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+      if (!this.getStoredTheme()) {
+        this.setTheme(e.matches ? 'dark' : 'light');
+      }
+    });
+  }
+};
+
+// Initialize Theme Immediately
+ThemeManager.init();
+
 document.addEventListener('DOMContentLoaded', () => {
+  // Re-sync toggle UI after DOM is ready
+  ThemeManager.updateToggleUI(ThemeManager.getCurrentTheme());
+
   // 1. Mobile Menu Toggle
   const menuBtn = document.getElementById('mobile-menu-btn');
   const mobileNav = document.getElementById('mobile-nav');
@@ -23,7 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Close mobile nav on link click
-  document.querySelectorAll('#mobile-nav a').forEach(link => {
+  document.querySelectorAll('#mobile-nav a:not(.theme-toggle-btn)').forEach(link => {
     link.addEventListener('click', () => {
       if (mobileNav) {
         mobileNav.classList.add('hidden');
@@ -32,16 +107,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 2. Navbar Background Blur on Scroll
+  // 2. Navbar Scroll Style Adjustment
   const header = document.getElementById('main-header');
   if (header) {
     window.addEventListener('scroll', () => {
       if (window.scrollY > 40) {
-        header.classList.add('bg-black/90', 'border-b', 'border-gold-500/20', 'py-3');
-        header.classList.remove('py-5');
+        header.classList.add('py-2', 'shadow-lg');
+        header.classList.remove('py-2.5');
       } else {
-        header.classList.remove('bg-black/90', 'border-b', 'border-gold-500/20', 'py-3');
-        header.classList.add('py-5');
+        header.classList.remove('py-2', 'shadow-lg');
+        header.classList.add('py-2.5');
       }
     });
   }
@@ -62,7 +137,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     revealElements.forEach(el => observer.observe(el));
   } else {
-    // Fallback if IntersectionObserver not supported
     revealElements.forEach(el => el.classList.add('is-visible'));
   }
 
@@ -70,7 +144,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const baContainer = document.querySelector('.ba-container');
   if (baContainer) {
     const overlay = baContainer.querySelector('.ba-overlay');
-    const overlayImg = overlay.querySelector('img');
+    const overlayImg = overlay ? overlay.querySelector('img') : null;
     const handle = baContainer.querySelector('.ba-slider-handle');
     let isDragging = false;
 
@@ -82,14 +156,11 @@ document.addEventListener('DOMContentLoaded', () => {
       if (position > rect.width) position = rect.width;
       
       const percentage = (position / rect.width) * 100;
-      overlay.style.width = `${percentage}%`;
-      handle.style.left = `${percentage}%`;
-      if (overlayImg) {
-        overlayImg.style.width = `${rect.width}px`;
-      }
+      if (overlay) overlay.style.width = `${percentage}%`;
+      if (handle) handle.style.left = `${percentage}%`;
+      if (overlayImg) overlayImg.style.width = `${rect.width}px`;
     }
 
-    // Set initial image width on resize
     function resizeOverlayImg() {
       const rect = baContainer.getBoundingClientRect();
       if (overlayImg) {
@@ -99,7 +170,6 @@ document.addEventListener('DOMContentLoaded', () => {
     resizeOverlayImg();
     window.addEventListener('resize', resizeOverlayImg);
 
-    // Event Listeners for Dragging
     const startDrag = (e) => {
       isDragging = true;
       const pageX = e.touches ? e.touches[0].pageX : e.pageX;
@@ -132,20 +202,20 @@ document.addEventListener('DOMContentLoaded', () => {
   if (filterBtns.length > 0 && shopItems.length > 0) {
     filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
+        const category = btn.getAttribute('data-filter');
+
         filterBtns.forEach(b => {
-          b.classList.remove('bg-amber-500', 'text-black', 'font-bold');
-          b.classList.add('bg-zinc-900', 'text-amber-200', 'hover:bg-zinc-800');
+          b.classList.remove('bg-amber-500', 'text-black', 'font-bold', 'active-filter');
+          b.classList.add('bg-zinc-800', 'text-amber-200');
         });
 
-        btn.classList.remove('bg-zinc-900', 'text-amber-200', 'hover:bg-zinc-800');
-        btn.classList.add('bg-amber-500', 'text-black', 'font-bold');
-
-        const category = btn.getAttribute('data-filter');
+        btn.classList.remove('bg-zinc-800', 'text-amber-200');
+        btn.classList.add('bg-amber-500', 'text-black', 'font-bold', 'active-filter');
 
         shopItems.forEach(item => {
           const itemCat = item.getAttribute('data-category');
           if (category === 'all' || itemCat === category) {
-            item.style.display = 'block';
+            item.style.display = 'flex';
             setTimeout(() => {
               item.style.opacity = '1';
               item.style.transform = 'scale(1)';
